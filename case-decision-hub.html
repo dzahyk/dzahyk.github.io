@@ -39,7 +39,7 @@
       <span class="case-kicker">AI + business operations / prototype</span>
       <div class="case-hero-row"><h1 id="caseTitle">Decision Hub</h1><p>A deal desk where AI reads the brief, rules set the price, and a manager signs one exact quote.</p></div>
       <div class="case-meta"><span class="case-chip" data-case-position>03 / 08</span><span class="case-chip">B2B Deal Desk</span><span class="case-chip">Synthetic data</span><a class="case-chip" href="https://dzahyk.github.io/decision-hub/" style="color:inherit;text-decoration:none">Product page ↗</a><a class="case-chip" href="https://github.com/dzahyk/decision-hub" style="color:inherit;text-decoration:none">Source code ↗</a></div>
-      <dl class="case-facts"><div><dt>Role</dt><dd>Solo — requirements, UX, backend, AI integration, testing; built with Claude (via Claude Code) as implementation and review assistant under my direction</dd></div><div><dt>Stack</dt><dd>FastAPI, PostgreSQL, React + TypeScript, Claude API (Opus 5.5)</dd></div><div><dt>Timeline</dt><dd>November 2026</dd></div><div><dt>Status</dt><dd>Prototype · 101 backend tests + 5 browser journeys</dd></div></dl>
+      <dl class="case-facts"><div><dt>Role</dt><dd>Solo — requirements, UX, backend, AI integration, testing; built with Claude (via Claude Code) as implementation and review assistant under my direction</dd></div><div><dt>Stack</dt><dd>FastAPI, PostgreSQL, React + TypeScript, Claude API (Opus 5.5)</dd></div><div><dt>Timeline</dt><dd>November 2026</dd></div><div><dt>Status</dt><dd>Prototype · 110 backend tests + 5 browser journeys</dd></div></dl>
     </section>
     <figure class="case-image page-width">
       <div class="case-image-wrap"><img src="assets/projects/decision-hub.webp" width="1600" height="1000" alt="Decision Hub product page: the headline “The model has no price field.” beside a sample brief with four quoted phrases and the rule-priced quote built from them, $102,300 at a 41.54% margin" decoding="async" fetchpriority="high"></div>
@@ -70,7 +70,7 @@
         <li><span>01</span><h3>The model proposes, code decides</h3><p>The model fills only seven requirement fields; its output schema has no price, discount or approval field. A deterministic engine prices on a versioned rate card.</p></li>
         <li><span>02</span><h3>Every value must show its source</h3><p>Each field quotes its source sentence. A quote not found in the brief is downgraded to “verify”; missing information stays missing, never guessed.</p></li>
         <li><span>03</span><h3>Approval belongs to one revision</h3><p>A manager approves a specific quote revision. Editing a field or re-pricing voids it, and nobody can approve a request they created.</p></li>
-        <li><span>04</span><h3>Personal data stays on the server</h3><p>Emails, phone numbers, ID numbers and named contacts are replaced with placeholders before any model call, then restored locally for the analyst.</p></li>
+        <li><span>04</span><h3>Personal data stays on the server</h3><p>Emails, phone numbers, ID numbers and names given as a contact (“PIC: Budi”) are replaced with placeholders before any model call, then restored locally for the analyst. A name with no such cue is not detected yet.</p></li>
       </ol>
     </div></section>
     <section class="case-story page-width" aria-labelledby="usersTitle"><span class="case-section-label">ROLES</span><div>
@@ -115,7 +115,7 @@
         <div class="case-table-wrap"><table class="case-table">
           <thead><tr><th scope="col">Check</th><th scope="col" class="num">Result</th></tr></thead>
           <tbody>
-            <tr><td>Backend tests (pricing oracle, approvals, concurrency, redaction)</td><td class="num">101 passing</td></tr>
+            <tr><td>Backend tests (pricing oracle, approvals, concurrency, redaction)</td><td class="num">110 passing</td></tr>
             <tr><td>Browser journeys with WCAG 2.2 AA scans</td><td class="num">5 / 5, 3 runs</td></tr>
             <tr><td>Labelled synthetic briefs in the evaluation set</td><td class="num">60</td></tr>
             <tr><td>Rule-based baseline: field-level exact match</td><td class="num">96.7%</td></tr>
